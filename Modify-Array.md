@@ -12,4 +12,5 @@ Operation | Description
 --------- | -----------
 *No Operation* | Output will be identical to the input.
 *Sort* | Output will contain all the values of the input, sorted by value.
-*Reflect Left* |
+*Reflect Left* | Output will be the input reflected across the first value. For example: : [0, 1, 2, 3, 4] -> [4, 3, 2, 1, 0, 1, 2, 3, 4]
+*Reflect Right* | Output will be the input reflected across the last value. For example: [0, 1, 2, 3, 4] -> [0, 1, 2, 3, 4, 3, 2, 1, 0]
